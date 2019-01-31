@@ -1,0 +1,12 @@
+01. Layer 2 Technologies Advanced - [:movie_camera:](https://youtu.be/Tne42lCDJvA)
+02. Routing Ospf Advanced - [:movie_camera:](https://youtu.be/Tne42lCDJvA)
+03. Access Control Lists Networking Address Translation - [:movie_camera:](https://youtu.be/Tne42lCDJvA)
+04. Domain Name System Ipv6 - [:movie_camera:](https://youtu.be/Tne42lCDJvA)
+05. Advanced Authentication with 802.1X - Wireless Networking Concepts - [:movie_camera:](https://youtu.be/Tne42lCDJvA)
+06. Quality of Service - Port Mirroring - [:movie_camera:](https://youtu.be/Tne42lCDJvA)
+07. Virtualization and Networking - [:movie_camera:](https://youtu.be/Tne42lCDJvA)
+08. Software Defined Networking - Part 1 - [:movie_camera:](https://youtu.be/Tne42lCDJvA)
+09. Software Defined Networking - Part 2 - [:movie_camera:](https://youtu.be/Tne42lCDJvA)
+10. Course Summary and Preparation for Exam - [:movie_camera:](https://youtu.be/Tne42lCDJvA)
+
+[SVN](http://svn.softuni.org/admin/svn/network-advanced/Dec-2018/)
