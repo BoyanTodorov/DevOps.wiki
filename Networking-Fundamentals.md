@@ -1,0 +1,8 @@
+01. Introduction to Networking - [:movie_camera:](https://youtu.be/Tne42lCDJvA)
+02. Ip Addresses and Host to Host Communication - [:movie_camera:](https://youtu.be/Tne42lCDJvA)
+03. Network Access Security and Vlans - [:movie_camera:](https://youtu.be/Tne42lCDJvA)
+04. Layer 2 Redundancy Spanning Tree Protocol - [:movie_camera:](https://youtu.be/Tne42lCDJvA)
+05. Ip Services and Basic Routing - [:movie_camera:](https://youtu.be/Tne42lCDJvA)
+06. Dynamic Routing with Ospf - [:movie_camera:](https://youtu.be/Tne42lCDJvA)
+07. Building a Lab with Virtual Physical Devices - [:movie_camera:](https://youtu.be/Tne42lCDJvA)
+08. Course Summary - [:movie_camera:](https://youtu.be/Tne42lCDJvA)
