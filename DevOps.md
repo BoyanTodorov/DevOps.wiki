@@ -1,4 +1,5 @@
 ## DevOps Basics
+[SVN](http://svn.softuni.org/admin/svn/dev-ops/trunk/Oct-2018/)
 
 01. Introduction to the DevOps World - [:movie_camera:](https://youtu.be/Tne42lCDJvA)
 02. Basics of Containerization - [:movie_camera:](https://youtu.be/brtbF7m926I)
@@ -10,6 +11,7 @@
 08. Exam Preparation - [:movie_camera:](https://youtu.be/EN852Afkh8A)
 
 ## DevOps Fundamentals
+[SVN](http://svn.softuni.org/admin/svn/dev-ops-fundamentals/Dec-2018/)
 
 01. Infrastructure As Code - [:movie_camera:](https://youtu.be/XmNFDW_Gbn8)
 02. Managing Containerized Applications - [:movie_camera:](https://youtu.be/cTFFk6ktr2g)
@@ -19,6 +21,3 @@
 06. Configuration Management - [:movie_camera:](https://youtu.be/9IQGTLvbosU)
 07. Extract And Analyze System Information - [:movie_camera:](https://youtu.be/_-0DXzY3kIM)
 08. Exam Preparation - [:movie_camera:](https://youtu.be/0k2DMicNg40)
-
-[SVN](http://svn.softuni.org/admin/svn/dev-ops-fundamentals/Dec-2018/)
-[SVN](http://svn.softuni.org/admin/svn/dev-ops/trunk/Oct-2018/)
