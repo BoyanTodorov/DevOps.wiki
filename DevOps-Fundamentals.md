@@ -5,6 +5,6 @@
 05. Aditional Tools - [:movie_camera:](https://youtu.be/AFjfPE9uVDE)
 06. Configuration Management - [:movie_camera:](https://youtu.be/9IQGTLvbosU)
 07. Extract And Analyze System Information - [:movie_camera:](https://youtu.be/_-0DXzY3kIM)
-08. Exam Preparation - [:movie_camera:](https://youtu.be/)
+08. Exam Preparation - [:movie_camera:](https://youtu.be/0k2DMicNg40)
 
 [SVN](http://svn.softuni.org/admin/svn/dev-ops-fundamentals/Dec-2018/)
