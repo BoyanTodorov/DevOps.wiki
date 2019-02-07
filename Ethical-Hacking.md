@@ -9,3 +9,8 @@
 06. [Web Based Hacking](https://youtu.be/pNdcpmnjWqQ)
 07. [Wireless Security and Attacks](https://youtu.be/T43fvr_pWOQ)
 08. [Denial of Service DOS Attack](https://youtu.be/vTfg9yLyBxg)
+
+## Ethical Hacking Advanced
+[SVN](#)
+01. [Course Overview](https://youtu.be/noIlUnQObmU)
+02. [Introduction in Ethical Hacking and Standards](https://youtu.be/mATCANwyeas)
