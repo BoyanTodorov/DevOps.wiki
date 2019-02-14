@@ -14,4 +14,4 @@
 [SVN](#)
 01. [Course Overview](https://youtu.be/noIlUnQObmU)
 02. [Introduction in Ethical Hacking and Standards](https://youtu.be/mATCANwyeas)
-03. [Acquiring Access. Analyze Vulnerabilities.](https://youtu.be/noIlUnQObmU)
+03. [Acquiring Access. Analyze Vulnerabilities.](https://youtu.be/xzYneXviuLM)
