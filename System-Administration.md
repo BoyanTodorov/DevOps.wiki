@@ -6,6 +6,7 @@
 
 01. Linux Virtualization [:movie_camera:](https://youtu.be/WiLqrMDT0Nw)
 02. Console Help Security [:movie_camera:](https://youtu.be/lDZseC_e7t0)
+03. Editors Files Streams [:movie_camera:](https://youtu.be/Pkd96dcprpA)
 
 ## Windows System Administration
 
