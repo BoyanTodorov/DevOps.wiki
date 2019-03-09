@@ -7,6 +7,8 @@
 01. Linux Virtualization [:movie_camera:](https://youtu.be/WiLqrMDT0Nw)
 02. Console Help Security [:movie_camera:](https://youtu.be/lDZseC_e7t0)
 03. Editors Files Streams [:movie_camera:](https://youtu.be/Pkd96dcprpA)
+04. Networks Software Services [:movie_camera:](https://youtu.be/qPcmFyqgZiY)
+05. Processes Management [:movie_camera:](https://youtu.be/lUDLz_-Ebyo)
 
 ## Windows System Administration
 
