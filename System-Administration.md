@@ -9,6 +9,7 @@
 03. Editors Files Streams [:movie_camera:](https://youtu.be/Pkd96dcprpA)
 04. Networks Software Services [:movie_camera:](https://youtu.be/qPcmFyqgZiY)
 05. Processes Management [:movie_camera:](https://youtu.be/lUDLz_-Ebyo)
+06. Disks-File-Systems-Archives [:movie_camera:](https://youtu.be/_YPW5j-dyiA)
 
 ## Windows System Administration
 
