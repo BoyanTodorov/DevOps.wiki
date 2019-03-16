@@ -18,3 +18,6 @@
 01. Course Overview [:movie_camera:](https://youtu.be/noIlUnQObmU)
 02. Introduction in Ethical Hacking and Standards [:movie_camera:](https://youtu.be/mATCANwyeas)
 03. Acquiring Access. Analyze Vulnerabilities. [:movie_camera:](https://youtu.be/xzYneXviuLM)
+04. Threats of Malware. Sniffing. DOS & DDOS [:movie_camera:](https://youtu.be/8JBgnIuhrs0)
+05. Intercepting and Bypassing [:movie_camera:](https://youtu.be/WtSk0NXJqQw)
+06. Hacking of Web Servers and Applications. SQL Code Injection. [:movie_camera:](https://youtu.be/OhlbdzDVCa4)
