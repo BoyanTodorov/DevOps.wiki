@@ -21,3 +21,4 @@
 04. Threats of Malware. Sniffing. DOS & DDOS [:movie_camera:](https://youtu.be/8JBgnIuhrs0)
 05. Intercepting and Bypassing [:movie_camera:](https://youtu.be/WtSk0NXJqQw)
 06. Hacking of Web Servers and Applications. SQL Code Injection. [:movie_camera:](https://youtu.be/OhlbdzDVCa4)
+07. Hacking of Wireless Web. Hacking of Mobile Platforms. [:movie_camera:](https://youtu.be/3NgXLb1Af5g)
