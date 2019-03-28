@@ -11,7 +11,7 @@
 05. Processes Management [:movie_camera:](https://youtu.be/lUDLz_-Ebyo)
 06. Disks File Systems Archives [:movie_camera:](https://youtu.be/_YPW5j-dyiA)
 07. Databases Web Servers and Web Applications [:movie_camera:](https://youtu.be/pXbXaYLQ--A)
-08. Bash Scripts and Automation [:movie_camera:](#)
+08. Bash Scripts and Automation [:movie_camera:](https://youtu.be/jSgnXTMrFAI)
 09. Exam [:movie_camera:](#)
 
 ## Windows System Administration
