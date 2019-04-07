@@ -22,3 +22,4 @@
 05. Intercepting and Bypassing [:movie_camera:](https://youtu.be/WtSk0NXJqQw)
 06. Hacking of Web Servers and Applications. SQL Code Injection. [:movie_camera:](https://youtu.be/OhlbdzDVCa4)
 07. Hacking of Wireless Web. Hacking of Mobile Platforms. [:movie_camera:](https://youtu.be/3NgXLb1Af5g)
+08. Cryptography. Using Cloud Services. [:movie_camera:](https://youtu.be/D9RLzhwF8bU)
