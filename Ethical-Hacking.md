@@ -1,6 +1,6 @@
 ## Ethical Hacking Basics
 
-[SVN](http://svn.softuni.org/admin/svn/Ethical-Hacking/trunk/Nov-2018)
+[SVN](http://svn.softuni.org/admin/svn/Ethical-Hacking/trunk/June-2019/)
 
 01. Introduction to Ethical Hacking and Information Gathering [:movie_camera:](https://youtu.be/z_V8cRrunKc)
 02. Scanning and Enumeration [:movie_camera:](https://youtu.be/2xFpyG2XW8c)
@@ -13,7 +13,7 @@
 
 ## Ethical Hacking Advanced
 
-[SVN](#)
+[SVN](http://svn.softuni.org/admin/svn/ethical-hacking-advanced/Sept-2019/)
 
 01. Course Overview [:movie_camera:](https://youtu.be/noIlUnQObmU)
 02. Introduction in Ethical Hacking and Standards [:movie_camera:](https://youtu.be/mATCANwyeas)
