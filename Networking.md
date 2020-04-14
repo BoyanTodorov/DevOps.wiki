@@ -1,5 +1,5 @@
 ## Networking Fundamentals
-[SVN](http://svn.softuni.org/admin/svn/networks/Sep-2018/)
+[SVN](http://svn.softuni.org/admin/svn/networks/Oct-2019/)
 
 01. Introduction to Networking - [:movie_camera:](https://youtu.be/FVF-FVJgIQY)
 02. Ip Addresses and Host to Host Communication - [:movie_camera:](https://youtu.be/ZXlzcAQ5FbI)
@@ -11,7 +11,7 @@
 08. Course Summary - [:movie_camera:](https://youtu.be/NA39_BeCKoE)
 
 ## Networking Advanced
-[SVN](http://svn.softuni.org/admin/svn/network-advanced/Dec-2018/)
+[SVN](http://svn.softuni.org/admin/svn/network-advanced/Jan-2020/)
 
 01. Layer 2 Technologies Advanced - [:movie_camera:](https://youtu.be/w-30IEf_P9k)
 02. Routing Ospf Advanced - [:movie_camera:](https://youtu.be/aXF3Z8bNRpg)
